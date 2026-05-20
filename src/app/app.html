@@ -9,7 +9,7 @@
         <!-- <app-tasks [name]="selectedUser ? selectedUser.name : 'Select a user' " /> -->
 
         @if(selectedUser){
-        <app-tasks [name]="selectedUser.name" />
+        <app-tasks [singleId]="selectedUser.id" [name]="selectedUser.name" />
         } @else {
         <p id="fallback">Please select a user to view their tasks.</p>
         }

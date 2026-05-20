@@ -1,10 +1,5 @@
 import { Component, Input, Output, EventEmitter, input } from '@angular/core';
-
-type User = {
-  id: string;
-  name: string;
-  avatar: string;
-}
+import { type User } from '../user/user.model';
 
 @Component({
   selector: 'app-user',

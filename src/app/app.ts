@@ -12,7 +12,6 @@ import { TasksComponent } from './tasks/tasks';
 })
 export class App {
   users = DUMMY_USERS;
-
   selectedUserId?: string;
 
   onSelectUser(id: string) {
