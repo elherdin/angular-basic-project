@@ -2,7 +2,8 @@
 <main>
         <ul id="users">
                 @for (singleUser of users; track singleUser.id) {
-                <li><app-user [user]="singleUser" (select)="onSelectUser($event)" /></li>
+                <li><app-user [user]="singleUser" [selected]="singleUser.id === selectedUserId"
+                                (select)="onSelectUser($event)" /></li>
                 }
         </ul>
 
