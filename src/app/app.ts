@@ -8,7 +8,7 @@ import { TasksComponent } from './tasks/tasks';
   selector: 'app-root',
   imports: [HeaderComponent, UserComponent, TasksComponent],
   templateUrl: './app.html',
-  styleUrl: './app.css'
+  styleUrl: './app.css',
 })
 export class App {
   users = DUMMY_USERS;
